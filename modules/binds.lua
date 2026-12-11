@@ -3,7 +3,6 @@ local terminal             =    'kitty'
 local fileManager          =    'thunar'
 local menu                 =    'rofi -show drun -theme "~/.config/rofi/appsearcher/config.rasi"'
 local wallpaper            =    'bash ~/.config/rofi/wallsetter/wallsetter.sh'
-local powermenu            =    'bash ~/.config/rofi/powermenu/powermenu.sh'
 local screenshot           =    '~/.config/hypr/scripts/screenshot.sh'
 local browser              =    'librewolf'
 local powermenu            =	'~/.config/hypr/scripts/powermenu.sh'
@@ -28,7 +27,7 @@ hl.bind(mainMod .. " + P",                   hl.dsp.window.pseudo())
 hl.bind("ALT + CTRL + P",		             hl.dsp.exec_cmd(powermenu))
 
 -- System Controls
-hl.bind("F10", hl.dsp.exec_cmd("pactl set-sink-mute @DEFAULT_SINK@ toggle"))
+hl.bind("CTRL + F10", hl.dsp.exec_cmd("pactl set-sink-mute @DEFAULT_SINK@ toggle"))
 hl.bind("F11", hl.dsp.exec_cmd("pactl set-sink-mute @DEFAULT_SINK@ 0 && pactl set-sink-volume @DEFAULT_SINK@ -5%"))
 hl.bind("F12", hl.dsp.exec_cmd("pactl set-sink-mute @DEFAULT_SINK@ 0 && pactl set-sink-volume @DEFAULT_SINK@ +5%"))
 hl.bind(mainMod .. " + space",              hl.dsp.exec_cmd("~/.config/hypr/scripts/switchlayout.sh"))
