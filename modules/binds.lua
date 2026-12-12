@@ -7,6 +7,8 @@ local screenshot           =    '~/.config/hypr/scripts/screenshot.sh'
 local browser              =    'librewolf'
 local powermenu            =	'~/.config/hypr/scripts/powermenu.sh'
 local autoclicker          =    '~/.local/bin/toggle-click.sh'
+local themeswitch          =    '~/.config/hypr/scripts/theme-switch.sh'
+local launcherstyle        =    '~/.config/hypr/scripts/theme-switch.sh --layout'
 -- Sets "Windows" key as main modifier
 local mainMod = "SUPER"
 
@@ -16,6 +18,8 @@ hl.bind(mainMod .. " + SHIFT + B",           hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + E",                   hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + D",                   hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + SHIFT + W",           hl.dsp.exec_cmd(wallpaper))
+hl.bind(mainMod .. " + SHIFT + T",           hl.dsp.exec_cmd(themeswitch))
+hl.bind(mainMod .. " + SHIFT + D",           hl.dsp.exec_cmd(launcherstyle))
 hl.bind(mainMod .. " + SHIFT + S",           hl.dsp.exec_cmd(screenshot))
 hl.bind(mainMod .. " + SHIFT + backslash",   hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + Q",                   hl.dsp.window.close())
