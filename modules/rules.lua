@@ -42,6 +42,13 @@ hl.layer_rule({
     animation      = "slide",
 })
 
+-- Screenshot overlay (snip.py): show and hide instantly, no fade
+hl.layer_rule({
+    name           = "snip-no-anim",
+    match          = { namespace = "snip" },
+    no_anim        = true,
+})
+
 -- Window Rules
 -- TerTime Rules
 hl.window_rule({
